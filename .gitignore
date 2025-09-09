@@ -1,0 +1,18 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Java build outputs
+/out/
+abstractAndInterface/out/
+demo1/out/
+target/
+build/
+bin/
+
+# Logs
+*.log
